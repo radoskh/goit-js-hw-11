@@ -49,9 +49,9 @@ export function clearGallery() {
 }
 
 export const showLoader = () => {
-  loader.classList.remove('is-visible');
+  loader.classList.add('is-visible');
 };
 
 export const hideLoader = () => {
-  loader.classList.add('is-visible');
+  loader.classList.remove('is-visible');
 };
